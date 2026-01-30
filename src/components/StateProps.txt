@@ -1,0 +1,29 @@
+Q1. What is State in React?
+    -> Define state
+    ans: state is a built in object in react components which is used to store dynamic data, data that changes over time. When the state changes react automatically re-renders the component to reflect the new data on the screen.
+
+    -> Where is state declared?
+    ans: State is declared inside a react component function, at the top level using a hook called useState().
+
+    -> Can child component directly change state? (Yes / No – Explain)
+    ans: No, A child component cannot directly change the parent’s state. State is owned by the component where it's declared. 
+
+Q2. What are Props in React? 
+    -> Define props
+    ans: props(properties) are a way to pass data from a parent component to a child component.
+
+    -> Are props mutable or immutable?
+    ans: immutable, Props are read-only, they cannot modified by the child component.
+
+    -> Purpose of props
+    ans: Props are used to pass data and functions from parent components to child components, making components dynamic and reusable.
+
+Q3. Difference between State and Props 
+ans:    state
+        -> State is managed within the component itself.
+        -> State is mutable and can be changed using useState().
+
+        Props
+        -> Props are passed from parent to child component.
+        -> props are immutable and cannot be modified by the child component.
+
